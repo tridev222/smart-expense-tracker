@@ -152,8 +152,6 @@ cd smart-expense-tracker
 
 **Kashish Bhardwaj**
 
-- GitHub: [@kashishbhardwaj](https://github.com/kashishbhardwaj)
-
 ---
 
 ## 📄 License & Acknowledgments
